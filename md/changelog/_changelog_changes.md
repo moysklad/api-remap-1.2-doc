@@ -6,6 +6,25 @@
 **Добавлен**
 - Раздел [Другие поля](#/documents/move#4-drugie-polya) для документа [Перемещение](#/documents/move#2-peremeshenie): `cargoName`, `carrier`, `consignee`, `consigneeBranch`, `consignor`, `consignorBranch`, `goodPackQuantity`, `shippingInstructions`, `stateContractId`, `transportFacility`, `transportFacilityNumber`, `shippingDocumentNumber` и `shippingDocumentDate`.
 
+### 26-11-2026
+**Изменено**
+- Добавлен фильтр по полю `acquire` в [Розничных сменах](#/documents/retailshift#3-roznichnye-smeny)
+- Добавлен фильтр по полю `acquire` в [Точках продаж](#/dictionaries/retailstore#2-tochka-prodazh)
+
+### 16-11-2026
+**Изменено**
+- Максимальное значение для поля `quantity` увеличено до 15 000 в [Позиции Заказа кодов маркировки](#/documents/emissionorder#4-pozicii-zakaza-kodov-markirovki)
+
+### 12-11-2026
+**Добавлено**
+- Эндпоинт для работы с [Аналогами ассортимента](#/dictionaries/assortment#3-analogi)
+- Ошибки [81000-81002](#/errors#3-kody-oshibok-dlya-analogov)
+- Ошибка [2035](#/errors#3-oshibki-formata)
+
+### 05-11-2026
+**Изменено**
+- Поле `expenseItem` в [Списании](#/documents/loss#2-spisanie) теперь учитывается при создании и изменении, включая массовые операции: переданная валидная ссылка на статью расходов сохраняется. Ранее переданное поле игнорировалось.
+
 ### 26-10-2026
 **Добавлено**
 - Возможность использовать комплекты в позиции документа [Вывод из оборота](#/documents/retireorder#2-vyvod-kodov-markirovki-iz-oborota)
