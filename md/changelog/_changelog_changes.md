@@ -2,6 +2,10 @@
 
 Список последних изменений в API Remap 1.2
 
+### 04-12-2026
+**Добавлено**
+- Новый тип уведомлений [Завершение изменения цен](#/notification/notification-types-details#3-zavershenie-izmeneniya-cen).
+
 ### 03-12-2026
 **Добавлен**
 - Раздел [Другие поля](#/documents/move#4-drugie-polya) для документа [Перемещение](#/documents/move#2-peremeshenie): `cargoName`, `carrier`, `consignee`, `consigneeBranch`, `consignor`, `consignorBranch`, `goodPackQuantity`, `shippingInstructions`, `stateContractId`, `transportFacility`, `transportFacilityNumber`, `shippingDocumentNumber` и `shippingDocumentDate`.
