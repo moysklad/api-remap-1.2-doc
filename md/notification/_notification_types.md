@@ -66,7 +66,6 @@
 | **NotificationInvoiceOutOverdue**            | Счет                   | Просрочен счёт, который не оплатил или не полностью оплатил покупатель |
 | **NotificationOrderNew**                     | Заказ покупателя       | Новый заказа покупателя                                                |
 | **NotificationOrderOverdue**                 | Заказ покупателя       | Просрочен заказ                                                        |
-| **NotificationPriceChangeCompleted**         | Обмен данными          | Завершено изменение цен                                                |
 | **NotificationRetailShiftClosed**            | Розничная торговля     | Закрыта смена                                                          |
 | **NotificationRetailShiftOpened**            | Розничная торговля     | Открыта смена                                                          |
 | **NotificationScript**                       | Сценарии               | Уведомление из сценария                                                |
@@ -88,3 +87,4 @@
 | **NewEventInEventFeed**                      | Отслеживаемые события  | Новое событие в отслеживаемом объекте                                  |
 | **RetireOrderByDemandNotificationCompleted** | Обмен данными          | Создание Вывода из оборота на основании Отгрузок выполнено             |
 | **SalesManagerChatMessage**                  | Чаты                   | Новое сообщение от менеджера отдела продаж                             |
+| **NotificationPriceChangeCompleted**         | Обмен данными          | Завершено изменение цен                                                |
