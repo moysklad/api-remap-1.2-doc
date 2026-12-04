@@ -5,6 +5,7 @@
 ### 04-12-2026
 **Добавлено**
 - Новый тип уведомлений [Завершение изменения цен](#/notification/notification-types-details#3-zavershenie-izmeneniya-cen).
+- Значение `changegoodsprices` (Изменение цен) для поля `source` в [аудите](#/audit/audit#3-filtry).
 
 ### 03-12-2026
 **Добавлен**
