@@ -87,3 +87,4 @@
 | **NewEventInEventFeed**                      | Отслеживаемые события  | Новое событие в отслеживаемом объекте                                  |
 | **RetireOrderByDemandNotificationCompleted** | Обмен данными          | Создание Вывода из оборота на основании Отгрузок выполнено             |
 | **SalesManagerChatMessage**                  | Чаты                   | Новое сообщение от менеджера отдела продаж                             |
+| **NotificationPriceChangeCompleted**         | Обмен данными          | Завершено изменение цен                                                |
