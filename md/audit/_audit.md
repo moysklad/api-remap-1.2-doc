@@ -75,7 +75,6 @@
 | **restapi**                    | REST API                       |
 | **retail**                     | Точка продаж                   |
 | **app**                        | Все действия                   |
-| **changegoodsprices**          | Изменение цен                  |
 
 Возможные значение параметров `eventType` и `entityType` приведены в разделе [Фильтры](#/audit/audit#3-poluchit-filtry)
 
@@ -540,7 +539,6 @@ curl --compressed -X GET \
 | **restapi**                    | REST API                                   |
 | **retail**                     | Точка продаж                               |
 | **scriptor**                   | Работа со сценариями                       |
-| **changegoodsprices**          | Изменение цен                              |
 
 + **uid** - 
   Параметр строкового типа. В качестве значения должен быть передан логин сотрудника, по которому
@@ -619,8 +617,7 @@ curl --compressed -X GET \
     "scriptor",
     "exportediclient1c",
     "importediclient1c",
-    "registration",
-    "changegoodsprices"
+    "registration"
   ],
   "entitytype": [
     "organization",
