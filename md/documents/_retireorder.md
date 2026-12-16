@@ -109,6 +109,7 @@
 | Значение                 | Описание                                               |
 |--------------------------|:-------------------------------------------------------|
 | **BY_SAMPLES**           | Продажа по образцам                                    |
+| **CAR_SERVICE_USE**      | Использование при техобслуживании или ремонте          |
 | **CONFISCATE_SALE**      | Конфискация                                            |
 | **DAMAGE_AND_LOSS**      | Утрата                                                 |
 | **DESTRUCTION**          | Уничтожение                                            |
@@ -147,19 +148,19 @@
 | **UTD**                        | Универсальный передаточный документ |
 
 #### Позиции Вывода из оборота
-Позиции Вывода из оборота - это список товаров/модификаций/партий.
+Позиции Вывода из оборота - это список товаров/модификаций/партий/комплектов.
 Объект позиции Вывода из оборота содержит следующие поля:
 
-| Название          | Тип                                                       | Описание                                                                                                                                                                                                                                                                   |
-|-------------------|:----------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **accountId**     | UUID                                                      | ID учетной записи<br>`+Обязательное при ответе` `+Только для чтения` `+Change-handler`                                                                                                                                                                                     |
-| **assortment**    | [Meta](#/general#3-metadannye) | Метаданные товара/партии/модификации, которую представляет собой позиция<br>`+Обязательное при ответе` `+Необходимо при создании` `+Expand` `+Change-handler`                                                                                                               |
-| **id**            | UUID                                                      | ID позиции<br>`+Обязательное при ответе` `+Только для чтения` `+Change-handler`                                                                                                                                                                                            |
-| **price**         | Float                                                     | Цена товара в копейках<br>`+Обязательное при ответе` `+Change-handler`                                                                                                                                                                                                     |
-| **quantity**      | Float                                                     | Количество товаров данного вида в позиции <br>`+Обязательное при ответе` `+Change-handler`                                                                                                                                                                                 |
-| **trackingCodes** | Array(Object)                                             | Коды маркировки товаров. [Подробнее тут](#/dictionaries/tracking-code#2-kody-markirovki) <br> `+Обязательное при ответе` `+Необходимо при создании`                                                                                                                           |
-| **vat**           | Int                                                       | НДС, которым облагается текущая позиция<br>`+Обязательное при ответе` `+Change-handler` `+Update-provider`                                                                                                                                                                 |
-| **vatEnabled**    | Boolean                                                   | Включен ли НДС для позиции. С помощью этого флага для позиции можно выставлять НДС = 0 или НДС = "без НДС". (vat = 0, vatEnabled = false) -> vat = "без НДС", (vat = 0, vatEnabled = true) -> vat = 0%.<br>`+Обязательное при ответе` `+Change-handler` `+Update-provider` |
+| Название          | Тип                              | Описание                                                                                                                                                                                                                                                                            |
+|-------------------|:---------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **accountId**     | UUID                             | ID учетной записи<br>`+Обязательное при ответе` `+Только для чтения` `+Change-handler`                                                                                                                                                                                              |
+| **assortment**    | [Meta](#/general#3-metadannye)   | Метаданные товара/партии/модификации/комплекта, которую представляет собой позиция<br>`+Обязательное при ответе` `+Необходимо при создании` `+Expand` `+Change-handler`                                                                                                             |
+| **id**            | UUID                             | ID позиции<br>`+Обязательное при ответе` `+Только для чтения` `+Change-handler`                                                                                                                                                                                                     |
+| **price**         | Float                            | Цена товара в копейках<br>`+Обязательное при ответе` `+Change-handler`                                                                                                                                                                                                              |
+| **quantity**      | Float                            | Количество товаров данного вида в позиции <br>`+Обязательное при ответе` `+Change-handler`                                                                                                                                                                                          |
+| **trackingCodes** | Array(Object)                    | Коды маркировки товаров. [Подробнее тут](#/dictionaries/tracking-code#2-kody-markirovki) <br> `+Обязательное при ответе` `+Необходимо при создании`                                                                                                                                 |
+| **vat**           | Int                              | НДС, которым облагается текущая позиция<br>`+Обязательное при ответе` `+Change-handler` `+Update-provider`                                                                                                                                                                          |
+| **vatEnabled**    | Boolean                          | Включен ли НДС для позиции. С помощью этого флага для позиции можно выставлять НДС = 0 или НДС = "без НДС". (vat = 0, vatEnabled = false) -> vat = "без НДС", (vat = 0, vatEnabled = true) -> vat = 0%.<br>`+Обязательное при ответе` `+Change-handler` `+Update-provider`          |
 
 С позициями можно работать с помощью [специальных ресурсов для управления позициями Вывода из оборота](#/documents/retireorder#3-upravlenie-poziciyami-vyvoda-iz-oborota),
 а также в составе отдельного Вывода из оборота. При работе в составе отдельного Вывода из оборота,
@@ -544,7 +545,7 @@ curl --compressed -X GET \
 | **VEGETABLE_OIL**                                               | RETAIL_SALE, EXPORT_OUTSIDE_EEU, EXPORT_INSIDE_EEU, OWN_USE, PRODUCTION_USE, DONATION, STATE_CONTRACT, DAMAGE_AND_LOSS, DESTRUCTION, CONFISCATE_SALE, UTILIZATION, EXPIRATION, VENDING, PACKING, DISTANCE, BY_SAMPLES, OTHER_TYPE, STATE_SECRET                                    |
 | **PET_FOOD**                                                    | RETAIL_SALE, EXPORT_OUTSIDE_EEU, EXPORT_INSIDE_EEU, OWN_USE, PRODUCTION_USE, DONATION, STATE_CONTRACT, DAMAGE_AND_LOSS, DESTRUCTION, CONFISCATE_SALE, UTILIZATION, EXPIRATION, VENDING, DISTANCE, BY_SAMPLES, PACKING, OTHER_TYPE, STATE_SECRET                                    |
 | **NABEER**                                                      | RETAIL_SALE, EXPORT_OUTSIDE_EEU, EXPORT_INSIDE_EEU, OWN_USE, PRODUCTION_USE, DONATION, STATE_CONTRACT, DAMAGE_AND_LOSS, DESTRUCTION, CONFISCATE_SALE, UTILIZATION, EXPIRATION, VENDING, DISTANCE, BY_SAMPLES, OTHER_TYPE                                                          |
-| **AUTO_FLUIDS**                                                 | RETAIL_SALE, BY_SAMPLES, DISTANCE, DONATION, OWN_USE, PRODUCTION_USE, STATE_SECRET, STATE_CONTRACT, CONFISCATE_SALE, OTHER_TYPE, UTILIZATION, DESTRUCTION, DAMAGE_AND_LOSS, EXPIRATION, EXPORT_INSIDE_EEU, VENDING, EXPORT_OUTSIDE_EEU                                            |
+| **AUTO_FLUIDS**                                                 | RETAIL_SALE, BY_SAMPLES, DISTANCE, DONATION, OWN_USE, PRODUCTION_USE, STATE_SECRET, STATE_CONTRACT, CONFISCATE_SALE, OTHER_TYPE, UTILIZATION, DESTRUCTION, DAMAGE_AND_LOSS, EXPIRATION, EXPORT_INSIDE_EEU, VENDING, EXPORT_OUTSIDE_EEU, CAR_SERVICE_USE                                            |
 | **GROCERY**                                                     | RETAIL_SALE, BY_SAMPLES, DISTANCE, DONATION, OWN_USE, PRODUCTION_USE, CONFISCATE_SALE, OTHER_TYPE, UTILIZATION, DESTRUCTION, DAMAGE_AND_LOSS, EXPIRATION, EXPORT_INSIDE_EEU, EXPORT_OUTSIDE_EEU, PACKING, STATE_SECRET                                                             |
 | **CHEMISTRY**                                                   | RETAIL_SALE, BY_SAMPLES, DISTANCE, VENDING, PACKING, OWN_USE, PRODUCTION_USE, DONATION, STATE_SECRET, STATE_CONTRACT, EXPORT_OUTSIDE_EEU, EXPORT_INSIDE_EEU, RETURN_TO_INDIVIDUAL, DAMAGE_AND_LOSS, DESTRUCTION, CONFISCATE_SALE, OTHER_TYPE, UTILIZATION, RECALL, EXPIRATION     |
 | **TOYS**                                                        | DONATION, RETURN_TO_INDIVIDUAL, DISTANCE, OTHER_TYPE, PRODUCTION_USE, OWN_USE, CONFISCATE_SALE, RECALL, STATE_CONTRACT, BY_SAMPLES, STATE_SECRET, VENDING, RETAIL_SALE, EXPORT_INSIDE_EEU, DESTRUCTION, UTILIZATION, DAMAGE_AND_LOSS, EXPORT_OUTSIDE_EEU, EXPIRATION              |
@@ -560,6 +561,7 @@ curl --compressed -X GET \
 | **retireOrderType**      | **supportingTransaction**                            |
 |--------------------------|:-----------------------------------------------------|
 | **BY_SAMPLES**           | RECEIPT, SALES_RECEIPT, OTHER, CONSIGNMENT_NOTE, UTD |
+| **CAR_SERVICE_USE**      | OTHER                                                |
 | **CONFISCATE_SALE**      | OTHER, CONSIGNMENT_NOTE, UTD                         |
 | **DAMAGE_AND_LOSS**      | OTHER                                                |
 | **DESTRUCTION**          | CERTIFICATE_OF_DESTRUCTION, OTHER                    |
@@ -1656,8 +1658,8 @@ curl --compressed -X GET \
 Запрос на создание новой позиции в Выводе из оборота.
 Для успешного создания необходимо в теле запроса указать следующие поля:
 
-+ **assortment** - Ссылка на товар/партию/модификацию, которую представляет собой позиция.
-+ **trackingCodes** - Коды маркировки товара/партии/модификации из assortment.
++ **assortment** - Ссылка на товар/партию/модификацию/комплект, которую представляет собой позиция.
++ **trackingCodes** - Коды маркировки товара/партии/модификации/комплекта из assortment.
 
 **Параметры**
 
