@@ -12,6 +12,13 @@
         ]
       },
       {
+        "title": "SDK",
+        "level": 2,
+        "folderPath": "./_sdk.md",
+        "children": [
+        ]
+      },
+      {
         "title": "Ограничения",
         "level": 2,
         "folderPath": "./_restrictions.md",
