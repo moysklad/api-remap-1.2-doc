@@ -4,6 +4,7 @@
 
 ### 17-12-2026
 **Добавлено**
+- Поддержка протокола change-handler в [карточке Контрагента](#/dictionaries/counterparty#2-kontragent)
 - Для [массового создания и обновления](#/general#4-massovoe-sozdanie-i-obnovlenie) добавлены эндпоинты с `/batch` в пути: `/entity/{type}/batch` и `/entity/{type}/{uuid}/{childpath}/batch` для дочерних ресурсов, поддерживающих эти операции. Прежние эндпоинты без `/batch` остаются доступны.
 
 ### 03-12-2026
