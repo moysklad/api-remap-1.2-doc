@@ -2,6 +2,10 @@
 
 Список последних изменений в API Remap 1.2
 
+### 18-12-2026
+**Добавлено**
+- Поле `images` у [Услуги](#/dictionaries/service#2-usluga) (не более 10 изображений). Работа с изображениями описана в разделе [Изображение](#/dictionaries/images#2-izobrazhenie)
+
 ### 17-12-2026
 **Добавлено**
 - Для [массового создания и обновления](#/general#4-massovoe-sozdanie-i-obnovlenie) добавлены эндпоинты с `/batch` в пути: `/entity/{type}/batch` и `/entity/{type}/{uuid}/{childpath}/batch` для дочерних ресурсов, поддерживающих эти операции. Прежние эндпоинты без `/batch` остаются доступны.
@@ -404,7 +408,7 @@
 
 ### 02-09-2025
 **Добавлено**
-- Поле `downloadPermanentHref` в [Изображениях](#/dictionaries/images#4-poluchit-postoyannuyu-ssylku-na-izobrazhenie-tovara-komplekta-modifikacii-ili-kartochki-kontenta)
+- Поле `downloadPermanentHref` в [Изображениях](#/dictionaries/images#4-poluchit-postoyannuyu-ssylku-na-izobrazhenie-tovara-uslugi-komplekta-modifikacii-ili-kartochki-kontenta)
 
 ### 25-08-2025
 **Добавлено**
@@ -682,7 +686,7 @@
 
 ### 16-07-2024
 **Добавлено**
-- Добавлено описание получения ссылки на [изображение](#/dictionaries/images#4-poluchit-postoyannuyu-ssylku-na-izobrazhenie-tovara-komplekta-modifikacii-ili-kartochki-kontenta)
+- Добавлено описание получения ссылки на [изображение](#/dictionaries/images#4-poluchit-postoyannuyu-ssylku-na-izobrazhenie-tovara-uslugi-komplekta-modifikacii-ili-kartochki-kontenta)
 
 ### 12-07-2024
 **Добавлен**
