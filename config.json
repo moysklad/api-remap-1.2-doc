@@ -12,13 +12,6 @@
         ]
       },
       {
-        "title": "SDK",
-        "level": 2,
-        "folderPath": "./_sdk.md",
-        "children": [
-        ]
-      },
-      {
         "title": "Ограничения",
         "level": 2,
         "folderPath": "./_restrictions.md",
@@ -36,6 +29,13 @@
         "title": "Ошибки",
         "level": 2,
         "folderPath": "./_errors.md",
+        "children": [
+        ]
+      },
+      {
+        "title": "SDK",
+        "level": 2,
+        "folderPath": "./_sdk.md",
         "children": [
         ]
       }
