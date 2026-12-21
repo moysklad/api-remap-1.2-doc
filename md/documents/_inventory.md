@@ -343,7 +343,7 @@ curl --compressed -X GET \
 ```
 
 ### Массовое создание и обновление Инвентаризаций 
-[Массовое создание и обновление](#/general#3-sozdanie-i-obnovlenie-neskolkih-obuektov) Инвентаризаций.
+[Массовое создание и обновление](#/general#4-massovoe-sozdanie-i-obnovlenie) Инвентаризаций.
 В теле запроса нужно передать массив, содержащий JSON представления Инвентаризаций, которые вы хотите создать или обновить.
 Обновляемые Инвентаризации должны содержать идентификатор в виде метаданных.
 
@@ -351,7 +351,7 @@ curl --compressed -X GET \
 
 ```shell
   curl --compressed -X POST \
-    "https://api.moysklad.ru/api/remap/1.2/entity/inventory" \
+    "https://api.moysklad.ru/api/remap/1.2/entity/inventory/batch" \
     -H "Authorization: Basic <Credentials>" \
     -H "Accept-Encoding: gzip" \
     -H "Content-Type: application/json" \
@@ -1298,13 +1298,6 @@ curl --compressed -X GET \
     -H "Accept-Encoding: gzip" \
     -H "Content-Type: application/json" \
       -d '{
-            "meta": {
-              "href": "https://api.moysklad.ru/api/remap/1.2/entity/inventory/7944ef04-f831-11e5-7a69-971500188b19/positions/201452a2-ad6f-11e6-8a84-bc5200000010",
-              "type": "inventoryposition",
-              "mediaType": "application/json"
-            },
-            "id": "201452a2-ad6f-11e6-8a84-bc5200000010",
-            "accountId": "c3cc7e30-99bb-11e6-8a84-bc5200000001",
             "quantity": 140,
             "price": 2000.0,
             "assortment": {
