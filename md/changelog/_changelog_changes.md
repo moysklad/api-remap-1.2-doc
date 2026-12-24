@@ -2,9 +2,23 @@
 
 Список последних изменений в API Remap 1.2
 
-### 17-12-2026
+### 24-12-2026
 **Добавлено**
 - Поддержка протокола change-handler в [карточке Контрагента](#/dictionaries/counterparty#2-kontragent)
+
+### 22-12-2026
+**Добавлено**
+- Новый тип уведомлений [Завершение изменения цен](#/notification/notification-types-details#3-zavershenie-izmeneniya-cen).
+
+### 21-12-2026
+**Добавлен**
+- Раздел [SDK](#/sdk#2-sdk) для работы с JSON API 1.2
+
+**Изменено**
+- [expand](#/general#3-zamena-ssylok-obuektami-s-pomoshyu-expand) будет игнорироваться в запросах на [создание и изменение](#/general#4-massovoe-sozdanie-i-obnovlenie), содержащих 100 и более сущностей. 
+
+### 17-12-2026
+**Добавлено**
 - Для [массового создания и обновления](#/general#4-massovoe-sozdanie-i-obnovlenie) добавлены эндпоинты с `/batch` в пути: `/entity/{type}/batch` и `/entity/{type}/{uuid}/{childpath}/batch` для дочерних ресурсов, поддерживающих эти операции. Прежние эндпоинты без `/batch` остаются доступны.
 
 ### 03-12-2026

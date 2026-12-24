@@ -31,6 +31,13 @@
         "folderPath": "./_errors.md",
         "children": [
         ]
+      },
+      {
+        "title": "SDK",
+        "level": 2,
+        "folderPath": "./_sdk.md",
+        "children": [
+        ]
       }
     ]
   },
