@@ -2,9 +2,17 @@
 
 Список последних изменений в API Remap 1.2
 
+### 24-12-2026
+**Добавлено**
+- Поддержка протокола change-handler в [карточке Контрагента](#/dictionaries/counterparty#2-kontragent)
+
 ### 23-12-2026
 **Добавлено**
 - Модуль `mod__nct__kz` с полем `ntin` (идентификационный код товара) в сущности [Модификация](#/dictionaries/variant#2-modifikaciya) и [Комплект](#/dictionaries/bundle#2-komplekt) `+Только для Казахстана`
+
+### 22-12-2026
+**Добавлено**
+- Новый тип уведомлений [Завершение изменения цен](#/notification/notification-types-details#3-zavershenie-izmeneniya-cen).
 
 ### 21-12-2026
 **Добавлен**
