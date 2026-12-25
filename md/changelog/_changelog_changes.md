@@ -3,7 +3,7 @@
 Список последних изменений в API Remap 1.2
 
 ### 15-12-2026
-- добавлена ошибка [80006]((#/errors#3-kody-oshibok-dlya-transportnyh-upakovok))
+- добавлена ошибка [80006](#/errors#3-kody-oshibok-dlya-transportnyh-upakovok)
 
 ### 03-12-2026
 **Добавлен**
